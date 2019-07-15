@@ -4,7 +4,7 @@
 |    column name    |  datatype  |          details           |
 |-------------------|------------|----------------------------| 
 |`id`               |  string    |required                    |
-|`handle`           |  string    |required                    | 
+|`username`         |  string    |required                    | 
 |`email`            |  string    |required                    |
 |`fname`            |  string    |                            |
 |`lname`            |  string    |                            | 
