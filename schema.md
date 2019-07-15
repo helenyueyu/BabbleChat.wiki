@@ -6,6 +6,7 @@
 |`handle`           |  string    |required                    |
 |`fname`            |  string    |                            |
 |`lname`            |  string    |                            | 
-|`native_lang`      |  string    |required                    |
-|`foreign_lang`     |  string    |required                    |
+|`to_share`         |  string    |required                    |
+|`to_learn`         |  string    |required                    |
 |`password_digest`  |  string    |required                    |
+|`date`             |   date     |default Date.now            |
