@@ -21,3 +21,10 @@
 |`terms`            |  object    |required                    |  
 |`userId`           |  objectId  |required, reference         |
 |`date`             |   date     |default Date.now            |
+
+## `babble_buddies`
+|    column name    |  datatype  |          details           |
+|-------------------|------------|----------------------------|  
+|`user1_id`         |  string    |required, ref               |
+|`user2_id`         |  string    |required, ref               | 
+|`date`             |   date     |default Date.now            |
