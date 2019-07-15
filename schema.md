@@ -17,7 +17,7 @@
 |    column name    |  datatype  |          details           |
 |-------------------|------------|----------------------------|  
 |`id`               |  string    |required                    |
-|`language`         |  string    |required                    |
+|`title`            |  string    |required                    |
 |`terms`            |  object    |required                    |  
 |`userId`           |  objectId  |required, reference         |
 |`date`             |   date     |default Date.now            |
