@@ -4,6 +4,7 @@
 |    column name    |  datatype  |          details           |
 |-------------------|------------|----------------------------| 
 |`handle`           |  string    |required                    |
+|`id`               |  string    |required                    |
 |`fname`            |  string    |                            |
 |`lname`            |  string    |                            | 
 |`to_share`         |  string    |required                    |
