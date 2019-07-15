@@ -5,6 +5,7 @@
 |-------------------|------------|----------------------------| 
 |`handle`           |  string    |required                    |
 |`id`               |  string    |required                    |
+|`email`            |  string    |required                    |
 |`fname`            |  string    |                            |
 |`lname`            |  string    |                            | 
 |`to_share`         |  string    |required                    |
